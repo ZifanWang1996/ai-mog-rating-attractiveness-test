@@ -1,0 +1,127 @@
+{
+  "title": "AI Mog Rating和 Attractiveness Test｜自拍对照报告价格",
+  "description": "查看自拍对照报告价格，比较免费浏览器分析与多照对照报告，并了解付款和退款。",
+  "h1": "自拍对照报告定价",
+  "heroText": "想验证一次重拍，先用免费方案；想从一组候选自拍里选片，再看报告方案。",
+  "ctas": [
+    {
+      "label": "购买多照对照报告",
+      "href": "/pricing/?plan=multi-photo-report",
+      "primary": true,
+      "action": "checkout",
+      "product": "multi-photo-report"
+    },
+    {
+      "label": "免费对照自拍",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "方案与价格",
+      "body": "下列价格以美元计。",
+      "items": [
+        {
+          "title": "免费双照对照",
+          "body": "$0。每次最多对照两张自拍。"
+        },
+        {
+          "title": "多照对照报告",
+          "body": "$9.97，一次性付款。每次最多 5 张照片，每单 5 次分析、1 份报告。"
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "方案对比",
+      "body": "按你想带走的结果选方案。",
+      "table": {
+        "caption": "照片对照结果",
+        "columns": [
+          "对照方式",
+          "免费双照对照",
+          "多照对照报告"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "结果形式",
+              "在浏览器查看亮度、亮暗裁切和可测的头部倾斜；有第二张时显示可比指标的差值及缺测原因",
+              "把同组候选照片的分析结果汇成一份对照报告"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "付款常见问题",
+      "body": "如对账单有疑问，请保留订单确认信息。"
+    },
+    {
+      "id": "trust",
+      "title": "照片如何处理",
+      "body": "查看[照片隐私说明](/privacy/)。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "需要取消订阅吗？",
+      "answer": "不需要。报告订单不会自动续费。"
+    },
+    {
+      "question": "发现重复扣款怎么办？",
+      "answer": "请通过[联系表单](/contact/)提供两笔交易的日期和订单编号，不要填写完整卡号。"
+    },
+    {
+      "question": "没收到报告，能申请退款吗？",
+      "answer": "可以提交申请。请按[退款说明](/refund/)提供订单信息；适用条件以该页为准。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "name": "多照对照报告",
+        "url": "https://site.example/pricing/",
+        "offers": {
+          "@type": "Offer",
+          "price": "9.97",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "需要取消订阅吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不需要。报告订单不会自动续费。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "发现重复扣款怎么办？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "请通过联系表单提供两笔交易的日期和订单编号，不要填写完整卡号。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "没收到报告，能申请退款吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以提交申请。请按退款说明提供订单信息；适用条件以该页为准。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
