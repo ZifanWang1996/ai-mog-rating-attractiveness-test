@@ -52,3 +52,6 @@ export function formatNumber(value: number, language: string, options?: Intl.Num
 export function formatPrice(amount: number, currency: string, language: string): string {
   return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
 }
+export const photoUI={base:'选择第一张自拍',next:'选择重拍照',choose:'先选择一张自拍',start:'分析自拍',compare:'对照两张照片',wait:'正在读取亮度',model:'正在定位双眼',hint:'JPG、PNG 或 WebP，照片只在本机处理。首次分析加载约 15 MB。',bad:'无法读取图片，请重新选择 JPG、PNG 或 WebP。',none:'未检测到人脸',many:'检测到多张人脸',uncertain:'双眼位置不清晰',failed:'定位失败，请重试',load:'模型未能加载，请检查网络后重试',diff:'差值',na:'不可比较',first:'首张',second:'重拍',unit:'百分点',advice:'重拍建议：',bright:'稍微调低曝光，看看亮处能否保留细节。',dark:'面向窗户补光，再拍一张。',tilt:'把手机放平，镜头对准双眼高度。',even:'保持光线不变，只调整一次取景距离。',face:'请单人正对镜头，露出双眼。',clear:'清除照片',sample:'试用示例自拍',undo:'退出示例',labels:['亮度','亮部裁切','暗部裁切','眼线倾斜']}
+export const chromeUI={skip:'跳至正文',menu:'菜单',faq:'常见问题',brand:'AI Mog Rating'}
+export const innerUI={email:'回复邮箱',message:'留言',send:'发送留言',sending:'正在发送',ok:'留言已保存。',error:'留言未保存，请检查网络后重试。',back:'免费对照自拍',paused:'暂未开放购买',support:'联系站主'}

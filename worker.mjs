@@ -158,10 +158,12 @@ export function cacheControlFor(pathname, status) {
 
 export default {
   async fetch(request, env) {
+    const robots = env.SHIPSITE_ENVIRONMENT === 'preview' ? {'X-Robots-Tag':'noindex, nofollow'} : {};
     const secureUrl = httpsRedirectFor(request.url);
-    if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
-    const response = await env.ASSETS.fetch(request);
+    if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { ...robots, Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const response = new URL(request.url).pathname.startsWith("/api/") ? await api(request,env) : await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
+    if (robots["X-Robots-Tag"]) headers.set("X-Robots-Tag", robots["X-Robots-Tag"]);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
     // The assets layer answers a miss (404) with no Content-Type header at
@@ -205,3 +207,37 @@ export default {
     return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
   },
 };
+import {handleShipsiteAuth} from './lib/shipsite-auth.mjs';
+import {handleShipsiteRelay} from './lib/shipsite-relay.mjs';
+async function api(request,env){
+ const json=(obj,status=200)=>Response.json(obj,{status,headers:{'Cache-Control':'no-store'}});
+ const {pathname:p,origin}=new URL(request.url);
+ const kit=await handleShipsiteAuth(request,env) || await handleShipsiteRelay(request,env);
+ if(!kit && request.method==='GET') {
+   const path=new URL(request.url).pathname;
+   if(path==='/api/auth/config') return Response.json({sign_in_ready:false,unified_broker:true});
+   if(path==='/api/auth/me') return Response.json({signedIn:false});
+ }
+ if(kit)return kit;
+ if(p==='/api/pay/status')return json({ready:false,mode:'setup',keysBound:false,project:env.SHIPSITE_PROJECT_ID,products:{}});
+ if(p==='/api/pay/plan')return json({plan:'free',tier:'free'});
+ if(request.method!=='POST'||!['/api/contact','/api/_site/events'].includes(p))return json({error:'not_found'},404);
+ if(request.headers.get('origin')&&request.headers.get('origin')!==origin)return json({},403);
+ if(+request.headers.get('content-length')>20000)return json({},413);
+ const data=await request.json().catch(()=>null);
+ if(!data)return json({},400);
+ const id=crypto.randomUUID().replaceAll('-','').slice(0,16),now=new Date().toISOString();
+ if(p==='/api/contact'){
+ const {email,message,name=''}=data;
+ if(typeof email!=='string'||!/^\S+@\S+\.\S+$/.test(email)||email.length>254||typeof message!=='string'||!message.trim()||message.length>5000)return json({},400);
+ await env.DB.prepare('INSERT INTO shipsite_contact_messages(id,path,payload,created_at) VALUES(?,?,?,?)').bind('msg_'+id,'/contact/',JSON.stringify({email,message,name}),now).run();
+ }else{
+ const {name,path}=data;
+ if(!/^[a-z][a-z0-9_]{1,39}$/.test(name||'')||/^(purchase|checkout_started|checkout_completed|refund)$/.test(name))return json({},400);
+ const props={};
+ for(const [k,v] of Object.entries(data.props||{}))if(/^(probe|retry|site_version_id|utm_source|utm_medium|utm_campaign|utm_content|capability|operation|reason|where|moment|variant|offer|tier|product|tool|duration_ms|error|format|experiment|target|label|action)$/.test(k)&&['string','boolean','number'].includes(typeof v)&&String(v).length<=150)props[k]=v;
+ if(request.headers.has('x-shipsite-qa-visit')||request.headers.get('x-shipsite-probe')==='1')props.probe=1;
+ await env.DB.prepare('INSERT INTO shipsite_events(id,name,path,props,occurred_at,sid) VALUES(?,?,?,?,?,?)').bind('evt_'+id,name,String(path||'/').split(/[?#]/)[0],JSON.stringify(props),now,'').run();
+ }
+ return json({ok:true});
+}

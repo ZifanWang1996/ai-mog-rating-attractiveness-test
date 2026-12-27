@@ -21,6 +21,7 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-2e84c63d-084-ai-mog-rating-a.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_2e84c63d-084"
 
 [env.preview]
 name = "ai-mog-rating-attractiveness-test-preview"
@@ -41,6 +42,7 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-2e84c63d-084-ai-mog-rating-a.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_2e84c63d-084"
 
 [env.production]
 name = "ai-mog-rating-attractiveness-test"
@@ -61,3 +63,14 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-2e84c63d-084-ai-mog-rating-a.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_2e84c63d-084"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "mog-2e84c63d-preview"
+database_id = "6b4d2890-31a6-483a-b428-07727c9eaa08"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "mog-2e84c63d-production"
+database_id = "0796cc0b-01fc-4b05-adce-8e601f889ea7"

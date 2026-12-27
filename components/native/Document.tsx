@@ -1,0 +1,5 @@
+import type {NativeRouteProps} from './registry'
+import {SiteHeader,SiteFooter} from '../site/SiteChrome'
+import {Container,Section,inline} from '../Layout'
+import {innerUI as u} from '@/lib/ui-strings'
+export default function Document({config,route,content,children,index=false,support=false}:{children?:React.ReactNode,index?:boolean,support?:boolean}&NativeRouteProps){return <><SiteHeader config={config} route={route}/><main id="main" className="doc"><Container><div className="lead"><h1>{content.h1}</h1><p>{inline(content.heroText)}</p>{children}{index&&<nav>{content.sections.map(s=><a key={s.id} href={'#'+s.id}>{s.title}</a>)}</nav>}</div></Container>{content.sections.map((s,i)=><Section key={s.id} id={s.id} title={s.title} band={!i}><p>{inline(s.body)}</p>{s.items?.map(it=><div key={it.title}><h3>{it.title}</h3><p>{inline(it.body)}</p></div>)}{!i&&support&&<a href="/contact/">{u.support}</a>}</Section>)}<Container><div className="lead"><a href="/">{u.back}</a></div></Container></main><SiteFooter config={config}/></>}
