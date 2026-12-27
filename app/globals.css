@@ -49,3 +49,61 @@ main p a{text-decoration:underline;text-underline-offset:4px}main .ss-plan{box-s
 .skip{position:absolute;left:16px;top:12px;background:white;z-index:10}.skip:focus{padding:12px}
 
 @media(max-width:600px){.doc>.ss-container:first-child{width:calc(100% - 32px);padding-inline:0;margin-inline:auto}}
+
+body,body :is(h1,h2,h3,button,input,textarea,select){font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body,body :is(p,li,button,input,textarea,select){font-size:1rem;line-height:1.55;overflow-wrap:anywhere}
+body main h1{font-size:clamp(1.875rem,4vw,2.5rem);font-weight:700;line-height:1.15;text-wrap:balance}
+#photo-frame{border:2px solid #76abcd;border-radius:12px;background:#f7fbfe;padding:16px}
+.picks:not(.short) .pick:not(:has(img)) span{background:#075bb6;color:white;font-weight:700;border-radius:6px;padding:12px 20px}
+
+/* Keep the choice, hint, sample and results legible on narrow screens. */
+.ss-hero .ss-hero-head>h1{margin-block-end:.65rem}
+.ss-hero>.ss-hero-intro{order:1;grid-column:feature;justify-self:center;text-align:center;align-items:center;margin-block-end:1.25rem}
+.ss-hero .ss-hero-intro p{font-size:1.0625rem;line-height:1.5;text-wrap:balance;text-align:center;margin-inline:auto;max-inline-size:46ch}
+.ss-hero .ss-hero-tool{order:2;margin-block-end:0}
+#tool{max-width:49rem;margin-inline:auto}
+#photo-frame{gap:1rem;padding:clamp(.875rem,2vw,1.5rem)}
+#photo-frame small{font-size:.9375rem;line-height:1.45;color:#36556b;text-align:center}
+.pick{min-height:clamp(12rem,29svh,17rem);gap:1.125rem}
+.pick svg{width:3rem;height:3rem}
+.picks:not(.short) .pick:not(:has(img)) span{padding:.8125rem 1.5rem;background:#075bb6;color:#fff;border:0;border-radius:.625rem;font-size:1.0625rem;font-weight:600;line-height:1.35;text-align:center;letter-spacing:0}
+.pick:hover span,.pick:focus-within span{background:#123f60}
+.pick.loaded span{color:#174e73;background:transparent;text-decoration:underline;text-underline-offset:.2em}
+.short .pick{gap:.5rem}
+.short .pick span{text-align:center;font-size:.9375rem;padding:.5rem}
+.example{margin-block:1rem 0}
+.example img{width:3.25rem;height:3.25rem;object-fit:cover;border-radius:.625rem}
+.example .quiet{font-size:1rem;font-weight:600;text-underline-offset:4px}
+#tool .ss-primary{font-size:1.0625rem;padding:.75rem 1.25rem;line-height:1.35}
+.result-scroll{max-width:100%;overflow-x:auto}
+.reading :is(th,td){font-size:1rem;text-align:right;line-height:1.4}
+.reading th:first-child{text-align:left}
+.reading td{font-variant-numeric:tabular-nums}
+.doc p,.doc li,.doc a,.foot a{overflow-wrap:anywhere}
+@media(max-width:600px){
+  .ss-hero .ss-hero-intro p{font-size:1rem}
+  .ss-hero>.ss-hero-intro{margin-block-end:1rem}
+  #photo-frame{gap:.875rem}
+  .short .pick{min-height:7.5rem;padding:.5rem}
+  .short .pick span{padding:.375rem .25rem}
+  .reading :is(th,td){font-size:.875rem;padding:6px 3px}
+}
+@media(max-width:360px){
+  .ss-hero h1{font-size:1.6875rem}
+  #photo-frame{padding:.75rem}
+  .picks{gap:.5rem}
+}
+.reading .result-scroll table{display:table;width:100%}
+.reading .result-scroll{inline-size:100%}
+.reading .result-scroll tbody td{padding-block:.625rem}
+#tool .short .pick span{padding:.625rem .5rem;line-height:1.25}
+/* Give the measurement its own row when four columns would squeeze the readings. */
+.reading{container-type:inline-size;width:100%}
+@container (max-width:22rem){
+  .reading .result-scroll table:has(thead th:nth-child(4)){display:block}
+  .reading table:has(thead th:nth-child(4)) :is(thead,tbody){display:block}
+  .reading table:has(thead th:nth-child(4)) tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .reading table:has(thead th:nth-child(4)) thead th:first-child{display:none}
+  .reading table:has(thead th:nth-child(4)) tbody th{grid-column:1/-1;padding:.45rem .3rem .125rem;text-align:left}
+  .reading table:has(thead th:nth-child(4)) :is(thead th,td){text-align:center;overflow-wrap:anywhere;padding:.375rem .125rem}
+}

@@ -1,60 +1,60 @@
 {
-  "title": "AI Mog Rating和 Attractiveness Test｜照片隐私说明",
-  "description": "了解自拍原图、测量结果、流程统计及登录和付款资料如何处理。",
-  "h1": "照片隐私说明",
-  "heroText": "AI Mog Rating和 Attractiveness Test 是由站主独立运营的网站，与提及的品牌无关联。",
+  "title": "Photo privacy | AI Mog Rating",
+  "description": "Learn how AI Mog Rating handles selfies, measurements, usage statistics, account details and payment information.",
+  "h1": "Photo privacy",
+  "heroText": "AI Mog Rating is independently operated and isn’t affiliated with the brands mentioned here.",
   "ctas": [],
   "sections": [
     {
       "id": "photos",
-      "title": "照片只在浏览器里处理",
-      "body": "原图、缩略图、面部关键点和读数不上送服务器。工具只在当前页面内存中使用它们；关闭页面会清除这次分析，设备上的原图不会被删除。"
+      "title": "Your photos stay in your browser",
+      "body": "We don’t send original images, previews, facial landmarks or readings to a server. They stay in memory on this page. Closing the page clears the analysis without deleting your original files."
     },
     {
       "id": "analytics",
-      "title": "统计不含照片内容",
-      "body": "站点汇总选图、开始分析和完成对照等流程事件，用来了解哪一步容易中断。统计不包含照片、关键点或测量读数。"
+      "title": "What we count",
+      "body": "We count actions such as choosing a photo, starting analysis and completing a comparison to see where people get stuck. These events contain no photos, facial landmarks or measurements."
     },
     {
       "id": "billing",
-      "title": "登录与订单资料",
-      "body": "[免费自拍对照](/)无需登录。购买报告时，登录服务处理账户邮箱；支付服务处理卡片资料，本站不保存卡号。",
+      "title": "Accounts and orders",
+      "body": "[Free comparisons](/) require no sign-in. When report sales open, the sign-in provider will handle account email addresses and the payment provider will handle card details. We don’t store card numbers.",
       "items": [
         {
-          "title": "订单权益",
-          "body": "多照对照报告一次性 $9.97；每轮最多 5 张，每单含 5 次分析和 1 份报告。订单记录用于核验这些权益、提供收据及处理退款。"
+          "title": "Order records",
+          "body": "The one-time $9.97 report covers up to 5 photos per session, 5 analyses and 1 report per order. Order records let us verify access, issue receipts and process refunds."
         },
         {
-          "title": "账户保留",
-          "body": "账户邮箱在账户存续期间保留；关闭账户后可请求删除。支付资料由支付服务保管。"
+          "title": "Account retention",
+          "body": "We keep your account email while your account is open. You can request deletion after closing it. The payment provider keeps payment details."
         }
       ]
     },
     {
       "id": "rights",
-      "title": "隐私请求",
-      "body": "如需查阅、更正或删除账户资料，请通过[联系表单](/contact/)说明请求类型。",
+      "title": "Privacy requests",
+      "body": "Use the [contact form](/contact/) to request access to your account information, correct it or ask us to delete it.",
       "items": [
         {
-          "title": "需要提供什么",
-          "body": "涉及订单时请附订单编号及登录邮箱。不必附自拍、测量读数或完整银行卡资料。"
+          "title": "What to include",
+          "body": "For an order request, include the order number and account email. Don’t send selfies, measurements or full card details."
         }
       ]
     },
     {
       "id": "your-files",
-      "title": "你的文件",
-      "body": "在你设备上运行的处理不会上传任何文件。本站只匿名记录每次处理的概况（如时长、格式、是否成功），不记录文件内容或文件名。"
+      "title": "Your files",
+      "body": "Local processing never uploads your files. Anonymous processing statistics may include duration, format and success or failure, but never file names or contents."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "照片隐私说明",
+    "headline": "Photo privacy",
     "url": "https://site.example/privacy/",
     "author": {
       "@type": "Organization",
-      "name": "AI Mog Rating和 Attractiveness Test"
+      "name": "AI Mog Rating"
     }
   }
 }

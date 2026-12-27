@@ -1,19 +1,19 @@
 {
-  "title": "AI Mog Rating和 Attractiveness Test｜自拍对照",
-  "description": "选择自拍，在浏览器查看光线与角度读数。只改一个拍摄条件，再用两张照片对照选头像。",
-  "brandName": "AI Mog Rating和 Attractiveness Test",
+  "title": "Compare two selfies | AI Mog Rating",
+  "description": "Compare lighting, clipped highlights and shadows, and head tilt in two selfies for free. See what changed after a retake without uploading your photos.",
+  "brandName": "AI Mog Rating",
   "domain": "ai-mog-rating-attractiveness-test.shipsite-preview.dev",
-  "language": "zh",
+  "language": "en",
   "locales": [],
   "routes": [
     {
       "path": "/",
       "contentKey": "home",
-      "title": "AI Mog Rating和 Attractiveness Test｜免费自拍对照",
-      "description": "AI Mog Rating和 Attractiveness Test 免费分析自拍亮度、亮暗裁切和可测的头部倾斜，按建议重拍，再用差值选头像。",
+      "title": "Compare two selfies | AI Mog Rating",
+      "description": "Compare lighting, clipped highlights and shadows, and head tilt in two selfies for free. See what changed after a retake without uploading your photos.",
       "index": true,
       "canonical": "/",
-      "navLabel": "自拍对照",
+      "navLabel": "Compare selfies",
       "role": "home",
       "routeArchetype": "home_tool",
       "indexPolicy": "index",
@@ -42,16 +42,16 @@
       "copyContractRef": "copy:5ab467e2933dc750908fac629d6df0d4ef0fa0e29bdd5b1061885d8d0568aead",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-11"
+      "lastModified": "2026-12-27"
     },
     {
       "path": "/pricing/",
       "contentKey": "pricing",
-      "title": "AI Mog Rating和 Attractiveness Test｜自拍对照报告价格",
-      "description": "查看自拍对照报告价格，比较免费浏览器分析与多照对照报告，并了解付款和退款。",
+      "title": "Selfie report pricing | AI Mog Rating",
+      "description": "Compare free two-photo analysis with the one-time multi-photo report. Review prices, report limits and refund terms.",
       "index": true,
       "canonical": "/pricing/",
-      "navLabel": "报告定价",
+      "navLabel": "Pricing",
       "role": "pricing",
       "routeArchetype": "pricing",
       "indexPolicy": "index",
@@ -71,16 +71,16 @@
       "copyContractRef": "copy:6c7af98934bffcb436861b4487b87f76e672142eb176a5c259be266a910fdc77",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-11"
+      "lastModified": "2026-12-27"
     },
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "AI Mog Rating和 Attractiveness Test｜照片隐私说明",
-      "description": "了解自拍原图、测量结果、流程统计及登录和付款资料如何处理。",
+      "title": "Photo privacy | AI Mog Rating",
+      "description": "Learn how AI Mog Rating handles selfies, measurements, usage statistics, account details and payment information.",
       "index": false,
       "canonical": "/privacy/",
-      "navLabel": "照片隐私",
+      "navLabel": "Photo privacy",
       "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
@@ -99,16 +99,16 @@
       "copyContractRef": "copy:31c1c11ab9265d9add108afa5e6c91bcf40ba92bb6b9a82d5bf8d1e0de979956",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-11"
+      "lastModified": "2026-12-27"
     },
     {
       "path": "/contact/",
       "contentKey": "contact",
-      "title": "AI Mog Rating和 Attractiveness Test｜联系",
-      "description": "通过表单反馈自拍分析结果、报告订单或照片隐私问题，了解留言时应提供哪些信息。",
+      "title": "Contact support | AI Mog Rating",
+      "description": "Get help with selfie readings, report orders, or photo privacy. See what to include in your message.",
       "index": false,
       "canonical": "/https://site.example/contact/",
-      "navLabel": "AI Mog Rating和 Attractiveness Test｜联系",
+      "navLabel": "Contact support",
       "routeArchetype": "article_guide",
       "indexPolicy": "noindex",
       "routeCompositionRequired": true,
@@ -126,16 +126,16 @@
       "copyContractRef": "copy:3f8134c024678b0e8554b187570e754673a9367fae436389cd6a67f9c67933a7",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-11"
+      "lastModified": "2026-12-27"
     },
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "AI Mog Rating和 Attractiveness Test｜使用条款",
-      "description": "了解使用自拍分析和购买报告时的照片权限、结果边界和订单条款。",
+      "title": "Terms of use | AI Mog Rating",
+      "description": "Review the rules for using AI Mog Rating, your rights to your files and results, and the limits of our service.",
       "index": false,
       "canonical": "/https://site.example/terms/",
-      "navLabel": "AI Mog Rating和 Attractiveness Test｜使用条款",
+      "navLabel": "Terms of use",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "routeCompositionRequired": true,
@@ -153,16 +153,16 @@
       "copyContractRef": "copy:82dfd950cc2afd2cf6e041d8259fa445a527cd445b8fa7db6741f4f3b716c7da",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-11"
+      "lastModified": "2026-12-27"
     },
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "AI Mog Rating和 Attractiveness Test｜浏览器存储说明",
-      "description": "了解浏览器如何保存会话信息，以及清除站点数据可能带来的影响。",
+      "title": "Cookie policy | AI Mog Rating",
+      "description": "Learn how AI Mog Rating counts visits and clicks without using tracking cookies.",
       "index": false,
       "canonical": "/https://site.example/cookies/",
-      "navLabel": "AI Mog Rating和 Attractiveness Test｜浏览器存储说明",
+      "navLabel": "Cookie policy",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "routeCompositionRequired": true,
@@ -180,16 +180,16 @@
       "copyContractRef": "copy:a052b95787eb41c01dc4b045758a979ea2228b3904f23b84099c8d396389977c",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-11"
+      "lastModified": "2026-12-27"
     },
     {
       "path": "/refund/",
       "contentKey": "refund",
-      "title": "AI Mog Rating和 Attractiveness Test｜退款政策",
-      "description": "查看多照对照报告未交付时如何申请退款，以及核对订单需要提供哪些信息。",
+      "title": "Refund policy | AI Mog Rating",
+      "description": "Check the 14-day refund window for unused purchases, exceptions for service failures and how to request a refund.",
       "index": false,
       "canonical": "/refund/",
-      "navLabel": "AI Mog Rating和 Attractiveness Test｜退款政策",
+      "navLabel": "Refund policy",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "routeCompositionRequired": true,
@@ -207,16 +207,16 @@
       "copyContractRef": "copy:1ff44a5a48980ffc8d7b0051dfde664a92f7a8ded8f9fd73dfcc29781af84778",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-11"
+      "lastModified": "2026-12-27"
     }
   ],
   "nav": [
     {
-      "label": "自拍对照",
+      "label": "Compare selfies",
       "href": "/"
     },
     {
-      "label": "报告定价",
+      "label": "Pricing",
       "href": "/pricing/"
     }
   ],
@@ -227,21 +227,21 @@
     "surface": "#f7fbfe",
     "text": "#142c3f",
     "accent": "#174e73",
-    "font": "system-ui, sans-serif"
+    "font": "system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif"
   },
   "visual": {
-    "navigationModel": "左标志与站名，紧接自拍对照及报告定价；右侧账户入口只接真实会话。手机一个可关闭菜单。",
-    "radiusFamily": "外框12，控件6",
-    "buttonGeometry": "平直圆角，触面至少44像素",
-    "surfaceTreatment": "水蓝实色场，浅白工作面，不悬浮",
-    "backgroundTexture": "无",
-    "dataDisplay": "并列原值与带符号差值，同项同一阅读线",
-    "iconLanguage": "两段等重几何切线",
+    "navigationModel": "Brand, comparison and pricing links with a collapsible mobile menu",
+    "radiusFamily": "12px panels, 6px controls",
+    "buttonGeometry": "Rounded corners, minimum 44px targets",
+    "surfaceTreatment": "Sky blue background and a light work area",
+    "backgroundTexture": "None",
+    "dataDisplay": "Align readings with signed differences",
+    "iconLanguage": "Two geometric strokes of equal weight",
     "sectionSequence": [],
     "density": "comfortable",
     "motion": "responsive",
     "motionMotifs": [
-      "结果沿读数线淡入，减少动态时立即显示"
+      "Fade in results unless reduced motion is preferred"
     ],
     "typeScale": 1.27,
     "headingWeight": 600,
@@ -259,13 +259,13 @@
         "from": "#a6cee5",
         "to": "#88b4cd"
       },
-      "font": "'Microsoft YaHei', 'PingFang SC', sans-serif",
-      "headingFont": "'LXGW WenKai TC', serif"
+      "font": "system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif",
+      "headingFont": "system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif"
     },
     "variantDefaults": {
-      "tool": "首张照片携带光线与一条建议，复拍后同项展开差值，眼线缺测以文字留空而不补零"
+      "tool": "Show a retake tip, then differences. Never substitute zero for missing tilt."
     },
-    "aestheticDirection": "同线校片",
+    "aestheticDirection": "Aligned photo readings",
     "customDialect": {
       "space": {
         "related": 0.9,
@@ -280,8 +280,8 @@
     },
     "firstScreenBrief": "",
     "brandVoice": {
-      "headline": "重拍以后，哪一项变了？",
-      "lede": "测量自拍的光线和可测眼线，再对照下一张。"
+      "headline": "Compare two selfies",
+      "lede": "Check lighting and head tilt side by side. Photos stay on your device."
     },
     "signatureObject": "",
     "subjectInventory": []
@@ -295,11 +295,11 @@
         },
         {
           "type": "hero",
-          "variant": "仅冻结标题"
+          "variant": "Page heading"
         },
         {
           "type": "tool",
-          "variant": "单照先行，同一指标行在复拍后扩为原值与差值",
+          "variant": "Show the first reading, then expand each row with the difference",
           "capability": "selfie-check"
         },
         {
@@ -311,7 +311,7 @@
             },
             {
               "type": "media",
-              "variant": "裁切两端概念插图",
+              "variant": "Highlight and shadow clipping diagram",
               "source": "readings"
             }
           ]
@@ -356,7 +356,7 @@
           },
           {
             "type": "cards",
-            "variant": "双档真实价格与单次购买",
+            "variant": "Two tiers with one-time report pricing",
             "source": "plans"
           },
           {
@@ -390,7 +390,7 @@
           },
           {
             "type": "actions",
-            "variant": "首屏原生联系表单 data-shipsite-contact 与发送状态"
+            "variant": "Contact form with submission status"
           },
           {
             "type": "prose",
@@ -531,11 +531,11 @@
           },
           {
             "type": "hero",
-            "variant": "仅冻结标题"
+            "variant": "Page heading"
           },
           {
             "type": "tool",
-            "variant": "单照先行，同一指标行在复拍后扩为原值与差值",
+            "variant": "Show the first reading, then expand each row with the difference",
             "capability": "selfie-check"
           },
           {
@@ -547,7 +547,7 @@
               },
               {
                 "type": "media",
-                "variant": "裁切两端概念插图",
+                "variant": "Highlight and shadow clipping diagram",
                 "source": "readings"
               }
             ]
@@ -584,33 +584,33 @@
   "toolSpecs": [
     {
       "id": "selfie-check",
-      "title": "自拍对照",
-      "jtbd": "在浏览器分析一张自拍的亮度、亮暗裁切和可测的头部倾斜，给一条重拍建议，并在选入第二张自拍时输出可比指标的差值及缺测原因。",
+      "title": "Compare selfies",
+      "jtbd": "Measure brightness, clipping and head tilt locally. Suggest a retake and compare it with the first photo, explaining missing measurements.",
       "inputs": [
         {
           "id": "baseline",
           "kind": "file",
-          "label": "选择第一张自拍",
+          "label": "Choose a selfie",
           "required": true,
           "typical": {
             "kind": "photo",
-            "profile": "手机 JPEG 自拍，约1200万像素、3至6 MB"
+            "profile": "12 MP phone JPEG, 3 to 6 MB"
           }
         },
         {
           "id": "retake",
           "kind": "file",
-          "label": "选择重拍照",
+          "label": "Choose a retake",
           "required": true,
           "typical": {
             "kind": "photo",
-            "profile": "相同拍摄场景的第二张手机 JPEG，约3至6 MB"
+            "profile": "Second JPEG in the same setting, 3 to 6 MB"
           }
         }
       ],
       "output": {
-        "label": "照片读数与重拍建议",
-        "description": "校正方向，等比限制工作尺寸后计算灰度均值与两端阈值比例。用同源固定版本 MediaPipe Face Landmarker 静态图模式、最多两脸，以两眼中心连线估计平面眼线；无人脸或定位不可靠不填零。第二张减首张，只对可比项给差值，裁切用百分点；同图亮度差值显示 0.0。测试可见区域为 [data-tool-output]，含亮度、亮部裁切、暗部裁切、眼线倾斜、重拍建议以及双照的差值；非人像提示未"
+        "label": "Photo readings and retake tip",
+        "description": "Normalize orientation and scale before computing mean brightness and clipping. Use local MediaPipe Face Landmarker for eye alignment. Report missing readings rather than zeros. Subtract the first reading from the second, using percentage points for clipping. Identical photos have a brightness difference of 0.0."
       },
       "acceptance": [
         {
@@ -619,19 +619,19 @@
           "expect": [
             {
               "kind": "contains",
-              "value": "亮度"
+              "value": "Brightness"
             },
             {
               "kind": "contains",
-              "value": "亮部裁切"
+              "value": "Clipped highlights"
             },
             {
               "kind": "contains",
-              "value": "暗部裁切"
+              "value": "Clipped shadows"
             },
             {
               "kind": "contains",
-              "value": "未检测到人脸"
+              "value": "No face detected"
             }
           ],
           "actions": [
@@ -647,7 +647,7 @@
             {
               "do": "assert-text",
               "target": "[data-tool-output]",
-              "contains": "重拍建议"
+              "contains": "Retake tip"
             }
           ]
         },
@@ -661,11 +661,11 @@
             },
             {
               "kind": "contains",
-              "value": "未检测到人脸"
+              "value": "No face detected"
             },
             {
               "kind": "contains",
-              "value": "不可比较"
+              "value": "Not comparable"
             }
           ],
           "actions": [
@@ -697,41 +697,33 @@
             {
               "do": "assert-text",
               "target": "[data-tool-output]",
-              "contains": "差值"
+              "contains": "Change"
             }
           ]
         }
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "仅从本站下载固定版本模型与运行模块；照片、关键点和读数只留当前页面内存。"
+      "privacyNote": "The model and runtime load from this site. Photos, landmarks and readings stay in page memory."
     }
   ],
   "runtimeRequirements": {
     "requiresCapability": true,
     "requiredCapabilityOperations": [],
     "toolPromises": [
-      "在浏览器分析一张自拍的亮度、亮暗裁切和可测的头部倾斜，给一条重拍建议，并在选入第二张自拍时输出可比指标的差值及缺测原因。"
+      "Measure brightness, clipping and head tilt locally. Suggest a retake and compare it with the first photo, explaining missing measurements."
     ],
     "requiresAuth": true,
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "live_payment_keys"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
   },
   "demandSelectionHash": "dca92fa5dbbc6ea9178ffd1e6ba04c709c8131a05162210fd92cd61e7f783408",
   "assetPlan": [],
-  "recipeCss": ":root{--background:#B9DFF4;--text:#142C3F;--surface:#F7FBFE;--surface-alt:#DBEDF7;--accent:#174E73;--on-accent:#F7FBFE;--line:#55778C;--radius:12px}body{background:var(--background);color:var(--text);font-family:'Microsoft YaHei','PingFang SC',sans-serif;line-height:1.75}h1,h2,h3{font-family:'LXGW WenKai TC',serif;font-weight:600;text-wrap:balance}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-drop{background:var(--surface-alt);border:2px solid var(--line)}.ss-drop:hover,.ss-drop.is-dragover{background:#C4E1F2;border-color:var(--accent)}.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:6px}.ss-primary:hover{background:#123F60}.ss-primary:active{background:#0D304B;transform:translateY(2px)}.ss-secondary{background:var(--surface);border:2px solid var(--accent);color:var(--text);border-radius:6px}.ss-secondary:hover:not(:disabled){background:var(--surface);color:#0D304B;outline:2px solid var(--accent);outline-offset:1px}.ss-secondary:active:not(:disabled){background:#AFCFE3;border-color:#0D304B;transform:translateY(2px)}.ss-primary:disabled,.ss-primary[aria-disabled=true],.ss-secondary:disabled{background:#BDD8E8;color:#284F67;cursor:not-allowed}.ss-secondary:focus-visible,:focus-visible{outline:3px solid #0D304B;outline-offset:3px}progress{appearance:none;-webkit-appearance:none;border:0;border-radius:6px;background:var(--surface-alt);color:var(--accent)}progress::-webkit-progress-bar{background:var(--surface-alt);border-radius:6px}progress::-webkit-progress-value{background:var(--accent);border-radius:6px}progress::-moz-progress-bar{background:var(--accent);border-radius:6px}input,textarea,select{accent-color:var(--accent);border-color:var(--line);background:var(--surface);color:var(--text)}input:hover,textarea:hover,select:hover{background:var(--surface-alt)}input:disabled,textarea:disabled,select:disabled{background:#DBEDF7;color:#284F67}a{color:#174E73}a:hover{color:#0D304B;text-decoration-thickness:2px}td,output{font-variant-numeric:tabular-nums}[data-tool-output]{animation:arrive 160ms ease-out}@keyframes arrive{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){[data-tool-output]{animation:none}*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}",
+  "recipeCss": ":root{--background:#B9DFF4;--text:#142C3F;--surface:#F7FBFE;--surface-alt:#DBEDF7;--accent:#174E73;--on-accent:#F7FBFE;--line:#55778C;--radius:12px}body{background:var(--background);color:var(--text);font-family:system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif;line-height:1.55}h1,h2,h3{font-family:system-ui, -apple-system, \"Segoe UI\", Roboto, Arial, sans-serif;font-weight:600;text-wrap:balance}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-drop{background:var(--surface-alt);border:2px solid var(--line)}.ss-drop:hover,.ss-drop.is-dragover{background:#C4E1F2;border-color:var(--accent)}.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:6px}.ss-primary:hover{background:#123F60}.ss-primary:active{background:#0D304B;transform:translateY(2px)}.ss-secondary{background:var(--surface);border:2px solid var(--accent);color:var(--text);border-radius:6px}.ss-secondary:hover:not(:disabled){background:var(--surface);color:#0D304B;outline:2px solid var(--accent);outline-offset:1px}.ss-secondary:active:not(:disabled){background:#AFCFE3;border-color:#0D304B;transform:translateY(2px)}.ss-primary:disabled,.ss-primary[aria-disabled=true],.ss-secondary:disabled{background:#BDD8E8;color:#284F67;cursor:not-allowed}.ss-secondary:focus-visible,:focus-visible{outline:3px solid #0D304B;outline-offset:3px}progress{appearance:none;-webkit-appearance:none;border:0;border-radius:6px;background:var(--surface-alt);color:var(--accent)}progress::-webkit-progress-bar{background:var(--surface-alt);border-radius:6px}progress::-webkit-progress-value{background:var(--accent);border-radius:6px}progress::-moz-progress-bar{background:var(--accent);border-radius:6px}input,textarea,select{accent-color:var(--accent);border-color:var(--line);background:var(--surface);color:var(--text)}input:hover,textarea:hover,select:hover{background:var(--surface-alt)}input:disabled,textarea:disabled,select:disabled{background:#DBEDF7;color:#284F67}a{color:#174E73}a:hover{color:#0D304B;text-decoration-thickness:2px}td,output{font-variant-numeric:tabular-nums}[data-tool-output]{animation:arrive 160ms ease-out}@keyframes arrive{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){[data-tool-output]{animation:none}*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
     "executableCapabilityIds": [
@@ -741,50 +733,57 @@
     "billingE2E": false,
     "backendMode": "WORKER_REQUIRED"
   },
-  "fontLinks": [
-    "https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap"
-  ],
+  "fontLinks": [],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
-      "title": "工具与支持",
+      "title": "Tools and support",
       "links": [
         {
-          "label": "自拍对照",
+          "label": "Compare selfies",
           "href": "/"
         },
         {
-          "label": "报告定价",
+          "label": "Pricing",
           "href": "/pricing/"
         },
         {
-          "label": "联系",
+          "label": "Contact",
           "href": "/contact/"
         }
       ]
     },
     {
-      "title": "隐私与条款",
+      "title": "Privacy and terms",
       "links": [
         {
-          "label": "照片隐私",
+          "label": "Photo privacy",
           "href": "/privacy/"
         },
         {
-          "label": "使用条款",
+          "label": "Terms of use",
           "href": "/terms/"
         },
         {
-          "label": "浏览器存储说明",
+          "label": "Cookies and storage",
           "href": "/cookies/"
         },
         {
-          "label": "退款政策",
+          "label": "Refund policy",
           "href": "/refund/"
         }
       ]
     }
   ],
-  "footerNote": "本站由站主独立运营，与提及的品牌无关联。"
+  "footerNote": "AI Mog Rating is independently operated and is not affiliated with the brands mentioned here.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "live_payment_keys"
+    ],
+    "reviewPricing": true
+  }
 }

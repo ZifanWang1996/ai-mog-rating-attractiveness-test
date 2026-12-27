@@ -1,106 +1,106 @@
 {
-  "title": "AI Mog Rating和 Attractiveness Test｜免费自拍对照",
-  "description": "AI Mog Rating和 Attractiveness Test 免费分析自拍亮度、亮暗裁切和可测的头部倾斜，按建议重拍，再用差值选头像。",
-  "h1": "AI Mog Rating和 Attractiveness Test 自拍对照",
-  "heroText": "用 AI Mog Rating和 Attractiveness Test 免费分析自己的自拍。无需注册，每轮可用两张照片做对照。",
+  "title": "Compare two selfies | AI Mog Rating",
+  "description": "Compare lighting, clipped highlights and shadows, and head tilt in two selfies for free. See what changed after a retake without uploading your photos.",
+  "h1": "Compare two selfies",
+  "heroText": "Check lighting and head tilt side by side. Photos stay on your device.",
   "ctas": [],
   "sections": [
     {
       "id": "readings",
-      "title": "怎样看懂自拍读数",
-      "body": "先分析一张自己的自拍，看看哪些地方值得重拍。这里测量的是拍摄效果，不给长相打分，也不预测别人会更喜欢哪张照片。",
+      "title": "How to read your results",
+      "body": "Start with one selfie to see what you might change in a retake. The readings describe the photo, not your appearance. They can’t predict which shot someone else will prefer.",
       "items": [
         {
-          "title": "亮度看整张图",
-          "body": "亮度是画面像素的平均灰度，范围从 0 到 255。比如第二张照片里白墙占得更多，即使脸上的光没变，平均值也可能上升。"
+          "title": "Brightness covers the whole frame",
+          "body": "Brightness is the average gray level, from 0 to 255. If a white wall fills more of the second shot, the average can rise even when the light on your face hasn’t changed."
         },
         {
-          "title": "亮部还有纹理吗？",
-          "body": "灰度达到 250 的像素就计入亮部裁切。看见比例升高时，放大看看额头和鼻梁。要是只有窗外一片白，脸上仍有细节，就不必急着压低曝光。"
+          "title": "Can you see detail in the highlights?",
+          "body": "We count pixels at or above 250 as clipped highlights. If that percentage rises, zoom in on your forehead and the bridge of your nose. If only the window looks washed out, you may not need to lower the exposure."
         },
         {
-          "title": "暗部还看得清吗？",
-          "body": "灰度不超过 5 的像素计入暗部裁切。深色外套可能占掉大部分暗区。把照片缩到头像大小，看看头发、眼睛和衣领的轮廓是否仍然分明。"
+          "title": "Check the shadows at profile size",
+          "body": "Pixels at or below 5 count as clipped shadows. A dark jacket can account for most of them. Shrink the picture to profile size and see if you can still make out your hair, eyes and collar."
         },
         {
-          "title": "裁切与裁图的区别",
-          "body": "这里的裁切指亮暗两端可能丢失细节，不是剪掉照片边缘。[摄影曝光说明](https://blog.adobe.com/en/publish/2019/02/12/february-lightroom-releases)用纯白和纯黑举例说明了这种效果。"
+          "title": "Clipping isn’t cropping",
+          "body": "Clipping means detail may be lost at either end of the brightness range. It doesn’t cut off the edges of your photo. [Adobe’s guide](https://blog.adobe.com/en/publish/2019/02/12/february-lightroom-releases) shows how detail disappears into pure white or black."
         },
         {
-          "title": "头部倾斜看眼线",
-          "body": "工具通过[面部关键点](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker/web_js)估算双眼连线相对画面水平线的角度。手机握歪也会改变读数，不能只凭角度判断头有没有摆正。"
+          "title": "Head tilt follows your eye line",
+          "body": "We use [facial landmarks](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker/web_js) to estimate the angle between your eye line and the horizontal edge of the frame. Tilting your phone changes the reading too."
         }
       ]
     },
     {
       "id": "retake",
-      "title": "重拍时只改一处",
-      "body": "假设你喜欢原照的表情，但眼睛藏在阴影里。可以先试试换个光源位置，再用第二张照片验证效果。",
+      "title": "Change one thing in your retake",
+      "body": "Like your expression but can’t see your eyes in the shadows? Try moving a lamp and compare the results.",
       "steps": [
         {
-          "title": "留住基准照",
-          "body": "分析后保留第一张照片。记住眼睛下方阴影的位置，稍后再看这块区域有没有变化。"
+          "title": "Keep the original",
+          "body": "Leave your first selfie in the tool. Notice where the shadows fall under your eyes so you can check the same area later."
         },
         {
-          "title": "移动台灯",
-          "body": "把台灯从头顶移到脸的侧前方。保持背景、手机高度和拍摄距离不变，尽量沿用原来的构图。"
+          "title": "Move the lamp",
+          "body": "Move it from overhead to slightly in front of you and off to one side. Keep the background, camera height, distance and framing the same."
         },
         {
-          "title": "选入重拍照",
-          "body": "在第一张旁边选入第二张，再开始对照。两张都用原图，先别单独给其中一张加滤镜或剪成圆形头像。"
+          "title": "Choose the retake",
+          "body": "Add the second photo and compare. Use both originals without filters or circular profile crops."
         },
         {
-          "title": "看清差值方向",
-          "body": "差值是第二张减去第一张。假如暗部裁切从 8% 降至 3%，差值就是负 5 个百分点。负号只说明数值变小。"
+          "title": "Read the difference",
+          "body": "We subtract the first value from the second. If clipped shadows drop from 8% to 3%, the change is −5 percentage points. A minus sign just means the number went down."
         },
         {
-          "title": "回看眼睛",
-          "body": "眼部阴影变浅、额头又没有亮成一片，这次调整才解决了原先的问题。如果只是背景变亮，可以再换个灯的位置。"
+          "title": "Check your eyes again",
+          "body": "Did the shadows fade without washing out your forehead? If only the background got brighter, move the light again."
         },
         {
-          "title": "留心自动曝光",
-          "body": "移动同一盏灯，手机也可能自动调整曝光。差值反映最终拍下来的画面，不能单独算出台灯贡献了多少亮度。"
+          "title": "Allow for auto exposure",
+          "body": "Your phone may adjust exposure when you move the lamp. The numbers show the final image, not how much light came from the lamp alone."
         }
       ]
     },
     {
       "id": "limits",
-      "title": "没有角度怎么办？",
-      "body": "缺测不等于零度。只要有一张测不到眼线，倾斜角度就不可比较，但你仍能对照亮度和亮暗裁切。",
+      "title": "Why is head tilt missing?",
+      "body": "A missing angle doesn’t mean zero degrees. If we can’t measure both eye lines, you can still compare brightness and clipping.",
       "items": [
         {
-          "title": "侧脸或遮挡",
-          "body": "换一张双眼都清晰的正面照，把挡住眼睛的头发拨开。尽量让两眼处在同一片光线里，再分析一次。"
+          "title": "Side views and obstructions",
+          "body": "Try a front-facing shot with both eyes clearly visible. Move hair out of the way and light both eyes evenly."
         },
         {
-          "title": "合照",
-          "body": "有多张脸时，无法确定哪一双眼睛属于你。请改用自己的单人照，以免把另一人的姿态当成这次重拍的变化。"
+          "title": "Group photos",
+          "body": "We can’t tell which eyes are yours in a group. Choose a solo photo so you don’t compare someone else’s pose with yours."
         },
         {
-          "title": "文件打不开",
-          "body": "先确认原件能在相册里打开，再导出为 JPEG、PNG 或 WebP。仅修改文件名后缀不会转换图片格式。"
+          "title": "Files that won’t open",
+          "body": "Open the original in your photo library and export a JPEG, PNG or WebP. Renaming the file extension won’t convert the image."
         },
         {
-          "title": "照片与账户",
-          "body": "分析在浏览器内完成，不用注册。想了解网站会记录哪些操作，请看[照片隐私说明](/privacy/)。"
+          "title": "Photos and accounts",
+          "body": "You don’t need an account. Analysis runs in your browser. See [photo privacy](/privacy/) for the activity we record."
         }
       ]
     },
     {
       "id": "report",
-      "title": "多张候选怎么选？",
-      "body": "现在可以免费逐对比较。多照对照报告暂未开放购买，定价为一次性 $9.97，每次最多 5 张，每单含 5 次分析和 1 份报告。详见[报告定价](/pricing/)。",
+      "title": "Choosing from several selfies?",
+      "body": "Compare pairs for free. The multi-photo report isn’t for sale yet. The one-time price of $9.97 covers up to five photos per session, five analyses and one report per order. See [report pricing](/pricing/).",
       "items": [
         {
-          "title": "网站运营",
-          "body": "本站由站主独立运营，与提及的品牌无关联。"
+          "title": "Who runs this site?",
+          "body": "The site owner operates AI Mog Rating independently and has no affiliation with the brands mentioned here."
         }
       ]
     },
     {
       "id": "closing",
-      "title": "从手边这张自拍开始",
-      "body": "[分析自拍](/#tool)"
+      "title": "Ready to check your photos?",
+      "body": "[Compare your selfies](/#tool)"
     }
   ],
   "schema": {
@@ -108,7 +108,7 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "AI Mog Rating和 Attractiveness Test",
+        "name": "AI Mog Rating",
         "url": "https://site.example/",
         "applicationCategory": "MultimediaApplication",
         "offers": {
