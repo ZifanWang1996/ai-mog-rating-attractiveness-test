@@ -5,13 +5,6 @@
   "heroText": "想验证一次重拍，先用免费方案；想从一组候选自拍里选片，再看报告方案。",
   "ctas": [
     {
-      "label": "购买多照对照报告",
-      "href": "/pricing/?plan=multi-photo-report",
-      "primary": true,
-      "action": "checkout",
-      "product": "multi-photo-report"
-    },
-    {
       "label": "免费对照自拍",
       "href": "/",
       "primary": false
@@ -21,11 +14,11 @@
     {
       "id": "plans",
       "title": "方案与价格",
-      "body": "下列价格以美元计。",
+      "body": "价格以美元计。目前可直接使用免费方案。",
       "items": [
         {
           "title": "免费双照对照",
-          "body": "$0。每次最多对照两张自拍。"
+          "body": "$0。看重拍前后的差值，每次最多两张。"
         },
         {
           "title": "多照对照报告",
@@ -35,8 +28,8 @@
     },
     {
       "id": "comparison",
-      "title": "方案对比",
-      "body": "按你想带走的结果选方案。",
+      "title": "结果有什么不同？",
+      "body": "免费结果直接显示在选片区下方。",
       "table": {
         "caption": "照片对照结果",
         "columns": [
@@ -58,26 +51,26 @@
     {
       "id": "faq",
       "title": "付款常见问题",
-      "body": "如对账单有疑问，请保留订单确认信息。"
+      "body": "如需核对账单，请保留订单确认信息。"
     },
     {
       "id": "trust",
       "title": "照片如何处理",
-      "body": "查看[照片隐私说明](/privacy/)。"
+      "body": "免费分析在浏览器内完成。详见[照片隐私说明](/privacy/)。"
     }
   ],
   "faq": [
     {
-      "question": "需要取消订阅吗？",
-      "answer": "不需要。报告订单不会自动续费。"
+      "question": "要取消订阅吗？",
+      "answer": "不用。多照报告按单计费，不会自动续费。"
     },
     {
-      "question": "发现重复扣款怎么办？",
-      "answer": "请通过[联系表单](/contact/)提供两笔交易的日期和订单编号，不要填写完整卡号。"
+      "question": "有两笔相同的扣款怎么办？",
+      "answer": "请通过[联系表单](/contact/)发送两笔交易的日期和订单编号，不要填写完整卡号。"
     },
     {
-      "question": "没收到报告，能申请退款吗？",
-      "answer": "可以提交申请。请按[退款说明](/refund/)提供订单信息；适用条件以该页为准。"
+      "question": "没收到报告怎么办？",
+      "answer": "请先核对订单状态，再按[退款政策](/refund/)中的条件提交申请。"
     }
   ],
   "schema": {
