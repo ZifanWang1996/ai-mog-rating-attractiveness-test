@@ -1,0 +1,60 @@
+{
+  "title": "AI Mog Rating和 Attractiveness Test｜照片隐私说明",
+  "description": "了解自拍原图、测量结果、流程统计及登录和付款资料如何处理。",
+  "h1": "照片隐私说明",
+  "heroText": "AI Mog Rating和 Attractiveness Test 是由站主独立运营的网站，与提及的品牌无关联。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "photos",
+      "title": "照片只在浏览器里处理",
+      "body": "原图、缩略图、面部关键点和读数不上送服务器。工具只在当前页面内存中使用它们；关闭页面会清除这次分析，设备上的原图不会被删除。"
+    },
+    {
+      "id": "analytics",
+      "title": "统计不含照片内容",
+      "body": "站点汇总选图、开始分析和完成对照等流程事件，用来了解哪一步容易中断。统计不包含照片、关键点或测量读数。"
+    },
+    {
+      "id": "billing",
+      "title": "登录与订单资料",
+      "body": "[免费自拍对照](/)无需登录。购买报告时，登录服务处理账户邮箱；支付服务处理卡片资料，本站不保存卡号。",
+      "items": [
+        {
+          "title": "订单权益",
+          "body": "多照对照报告一次性 $9.97；每轮最多 5 张，每单含 5 次分析和 1 份报告。订单记录用于核验这些权益、提供收据及处理退款。"
+        },
+        {
+          "title": "账户保留",
+          "body": "账户邮箱在账户存续期间保留；关闭账户后可请求删除。支付资料由支付服务保管。"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "隐私请求",
+      "body": "如需查阅、更正或删除账户资料，请通过[联系表单](/contact/)说明请求类型。",
+      "items": [
+        {
+          "title": "需要提供什么",
+          "body": "涉及订单时请附订单编号及登录邮箱。不必附自拍、测量读数或完整银行卡资料。"
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "你的文件",
+      "body": "在你设备上运行的处理不会上传任何文件。本站只匿名记录每次处理的概况（如时长、格式、是否成功），不记录文件内容或文件名。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "照片隐私说明",
+    "url": "https://site.example/privacy/",
+    "author": {
+      "@type": "Organization",
+      "name": "AI Mog Rating和 Attractiveness Test"
+    }
+  }
+}

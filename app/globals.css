@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "./frame-theme.css";
+
+/* This site's stylesheet. It is the site's own file: its engineer writes the
+   look here (the :root colour, font, radius and motion values, the base
+   styles, anything else). The geometry is the platform's: app/frame.css
+   (imported first, by app/layout.tsx and components/Layout.tsx) sets the
+   page's lines, the spacing and type scale and the control sizes, and the
+   line above adds its names beside Tailwind's own (p-group, gap-related,
+   text-2, max-w-content; app/frame-theme.css lists them). The block below names Tailwind colour and
+   radius utilities after the site's CSS variables (bg-accent → var(--accent),
+   rounded-control → var(--radius-control), …); a variable the site does not
+   define paints nothing. Rename, extend or delete it as the design needs. */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-secondary: var(--secondary);
+  --color-secondary-ink: var(--secondary-ink);
+  --color-secondary-soft: var(--secondary-soft);
+  --color-secondary-line: var(--secondary-line);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-ok-ink: var(--ok-ink);
+  --color-warn-ink: var(--warn-ink);
+  --color-bad-ink: var(--bad-ink);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad-soft: var(--bad-soft);
+  --color-ok-line: var(--ok-line);
+  --color-warn-line: var(--warn-line);
+  --color-bad-line: var(--bad-line);
+
+  --radius-panel: var(--radius);
+  --radius-control: var(--radius-control);
+}
+.skip:not(:focus){position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}.mark,.example,.lead nav{display:flex;align-items:center;gap:12px}.mark{font-weight:700;text-decoration:none}.foot,.lead form,.lead label{display:grid;gap:12px}.foot a,.quiet,.lead a{text-decoration:underline;text-underline-offset:4px}.example{justify-content:center;margin:24px auto}.example img,.pick img{object-fit:contain;border-radius:6px;max-height:100px}.picks{display:flex;gap:12px}.pick{position:relative;flex:1;min-width:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;min-height:clamp(260px,38vh,420px);padding:12px;background:#dbedf7;border:2px dashed #55778c;border-radius:10px;color:#174e73}.pick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}.pick span{display:block;padding:9px 16px;background:#fff;border:2px solid currentColor;border-radius:6px;font-weight:bold}.pick:hover,.pick.drag{background:#bfdef1;border-color:#174e73}.pick:active{background:#99c8e3}.pick:focus-within,:focus-visible{outline:3px solid #174e73;outline-offset:3px}.short .pick{min-height:132px;gap:6px}.short img{height:76px;max-width:100%}.short svg{height:36px}.short span{padding:4px 8px}.quiet{min-height:44px;color:#174e73;cursor:pointer}.quiet:hover,.quiet:active{color:#071620;background:#dbedf7}.quiet:disabled,.pick:has(:disabled){opacity:.65}.reading{animation:arrive .24s ease-out}.reading table,.doc table{width:100%;font-variant-numeric:tabular-nums;background:#f7fbfe}.reading td,.reading th,.doc td,.doc th{padding:8px}.reading thead,.doc thead,.reading tr:nth-child(even){background:#dbedf7}.reading td:last-child{font-weight:bold;color:#174e73}.reading p{margin-top:12px}.lead{max-width:44em;margin:auto;padding-block:40px}.lead p,.lead nav,.lead form{margin-top:20px}.lead nav{flex-wrap:wrap}.lead form,.ss-plan{padding:24px;background:#f7fbfe;border-radius:12px}.lead input,.lead textarea{width:100%;padding:10px;border:2px solid #55778c;background:white;border-radius:6px}.lead :is(input,textarea):hover{border-color:#142c3f}.ss-primary:disabled,.ss-primary[aria-disabled=true]{background:#55778c;color:white}@keyframes arrive{from{opacity:0;transform:translateY(8px)}}@media(prefers-reduced-motion:reduce){.reading{animation:none}}@media(max-width:600px){.reading :is(td,th){padding:4px 2px;font-size:14px}.short span{font-size:14px}.doc table{min-width:580px}.lead form{padding:16px}}
+main p a{text-decoration:underline;text-underline-offset:4px}main .ss-plan{box-shadow:none}main .ss-faq,main .ss-faq-item{border:none}main p, main li{font-size:1rem}
+
+.skip{position:absolute;left:16px;top:12px;background:white;z-index:10}.skip:focus{padding:12px}
+
+@media(max-width:600px){.doc>.ss-container:first-child{width:calc(100% - 32px);padding-inline:0;margin-inline:auto}}

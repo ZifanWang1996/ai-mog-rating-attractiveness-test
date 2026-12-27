@@ -1,0 +1,16 @@
+{
+  "name": "AI Mog Rating和 Attractiveness Test",
+  "short_name": "AI Mog Rating和 Attractiv",
+  "description": "选择自拍，在浏览器查看光线与角度读数。只改一个拍摄条件，再用两张照片对照选头像。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#b9dff4",
+  "theme_color": "#b9dff4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
