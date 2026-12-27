@@ -107,7 +107,7 @@
       "title": "Contact support | AI Mog Rating",
       "description": "Get help with selfie readings, report orders, or photo privacy. See what to include in your message.",
       "index": false,
-      "canonical": "/https://site.example/contact/",
+      "canonical": "/contact/",
       "navLabel": "Contact support",
       "routeArchetype": "article_guide",
       "indexPolicy": "noindex",
@@ -134,7 +134,7 @@
       "title": "Terms of use | AI Mog Rating",
       "description": "Review the rules for using AI Mog Rating, your rights to your files and results, and the limits of our service.",
       "index": false,
-      "canonical": "/https://site.example/terms/",
+      "canonical": "/terms/",
       "navLabel": "Terms of use",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
@@ -161,7 +161,7 @@
       "title": "Cookie policy | AI Mog Rating",
       "description": "Learn how AI Mog Rating counts visits and clicks without using tracking cookies.",
       "index": false,
-      "canonical": "/https://site.example/cookies/",
+      "canonical": "/cookies/",
       "navLabel": "Cookie policy",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
@@ -785,5 +785,8 @@
       "live_payment_keys"
     ],
     "reviewPricing": true
+  },
+  "analyticsTags": {
+    "ga4": "G-0KZQEHBQS2"
   }
 }

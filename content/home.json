@@ -34,6 +34,7 @@
     },
     {
       "id": "retake",
+      "anchorId": "retake-tips",
       "title": "Change one thing in your retake",
       "body": "Like your expression but can’t see your eyes in the shadows? Try moving a lamp and compare the results.",
       "steps": [
@@ -51,7 +52,7 @@
         },
         {
           "title": "Read the difference",
-          "body": "We subtract the first value from the second. If clipped shadows drop from 8% to 3%, the change is −5 percentage points. A minus sign just means the number went down."
+          "body": "We subtract the first value from the second. If clipped shadows drop from 8% to 3%, the change is −5 percentage points (pp). A minus sign just means the number went down."
         },
         {
           "title": "Check your eyes again",

@@ -56,6 +56,7 @@ export type PageVideo = { src: string; title: string };
 
 export type PageSection = {
   id: string;
+  anchorId?: string;
   title: string;
   body: string;
   items?: { title: string; body: string; price?: string; features?: string[] }[];
