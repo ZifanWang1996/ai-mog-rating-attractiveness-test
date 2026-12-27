@@ -49,3 +49,9 @@ main p a{text-decoration:underline;text-underline-offset:4px}main .ss-plan{box-s
 .skip{position:absolute;left:16px;top:12px;background:white;z-index:10}.skip:focus{padding:12px}
 
 @media(max-width:600px){.doc>.ss-container:first-child{width:calc(100% - 32px);padding-inline:0;margin-inline:auto}}
+
+body,body :is(h1,h2,h3,button,input,textarea,select){font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body,body :is(p,li,button,input,textarea,select){font-size:1rem;line-height:1.55;overflow-wrap:anywhere}
+body main h1{font-size:clamp(1.875rem,4vw,2.5rem);font-weight:700;line-height:1.15;text-wrap:balance}
+#photo-frame{border:2px solid #76abcd;border-radius:12px;background:#f7fbfe;padding:16px}
+.picks:not(.short) .pick:not(:has(img)) span{background:#075bb6;color:white;font-weight:700;border-radius:6px;padding:12px 20px}

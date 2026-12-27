@@ -1,25 +1,25 @@
 {
-  "title": "退款政策 — AI Mog Rating和 Attractiveness Test",
-  "description": "AI Mog Rating和 Attractiveness Test 的退款政策：数据实践、承诺与联系方式。",
-  "h1": "退款政策",
-  "heroText": "本页说明 AI Mog Rating和 Attractiveness Test 的退款政策。最后更新见页脚版权年份；实践如有变更会先更新本页。",
+  "title": "Refund policy | AI Mog Rating",
+  "description": "Check the 14-day refund window for unused purchases, exceptions for service failures and how to request a refund.",
+  "h1": "Refund policy",
+  "heroText": "We’ll update this page before our practices change. The copyright year in the footer indicates the last update.",
   "ctas": [],
   "sections": [
     {
       "id": "refund",
-      "title": "退款政策",
-      "body": "付款由托管的支付服务商处理，本站不接触也不保存你的银行卡信息；价格和适用税费在付款页面显示。一次性购买在付款成功后生效，不会自动续费。退款：自扣款之日起 14 天内，如果你尚未使用该次付费所含的额度，可以通过本站联系方式申请全额退款；已使用的周期或额度不予退款，法律另有规定的除外。因本站故障导致付费功能无法使用的，可申请按比例退款。本条款不影响你依据所在地消费者保护法律享有的权利。"
+      "title": "When you can request a refund",
+      "body": "A hosted payment provider handles payment. We never receive or store your card details. Checkout shows the price and applicable taxes. One-time purchases take effect after successful payment and don’t renew. If you haven’t used any credits from a purchase, [contact us](/contact/) within 14 days of the charge to request a full refund. Used periods or credits are nonrefundable unless the law requires otherwise. If a site failure prevents you from using a paid feature, you may request a prorated refund. Your rights under local consumer protection laws are unaffected."
     },
     {
       "id": "non-affiliation",
-      "title": "非官方声明",
-      "body": "本站是独立的非官方资料站，与其所介绍的产品或商标持有者无从属、赞助或背书关系。所有商标归其各自持有者所有。"
+      "title": "Independent operation",
+      "body": "This is an independent, unofficial site. The owners of the products and trademarks mentioned here aren’t affiliated with us and don’t sponsor or endorse this site. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "退款政策",
+    "name": "Refund policy",
     "dateModified": "2026-12-27"
   }
 }
